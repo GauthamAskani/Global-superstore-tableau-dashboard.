@@ -4,7 +4,6 @@
 
 📄 **[View the full project report (PDF)](B9IS107_Data_Analaytics_Visualisation_20025842.pdf)** — includes SSIS ETL screenshots, SQL schema, and SSRS reports
 
-📊 [View presentation slides (PPTX)](B9IS107%20-%20Data%20Analytics%20and%20Visualisation%20_%2020025842.pptx)
 
 
 
